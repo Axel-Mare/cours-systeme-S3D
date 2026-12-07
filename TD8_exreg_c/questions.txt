@@ -1,0 +1,4 @@
+1. #include <regex.h>
+2. regcomp() permet de compiler une expression régulière.
+3. regexec() permet d'appliquer l'expression régulière à une chaîne.
+4. Les résultats s'obtiennent via le tableau regmatch_t, qui contient les positions de début et de fin des correspondances.
