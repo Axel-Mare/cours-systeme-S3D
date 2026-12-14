@@ -1,0 +1,5 @@
+1. Définir les états de l'automate.
+2. Définir l'état initial et les états finaux.
+3. Programmer les transitions entre les états.
+4. Implémenter les règles de fonctionnement de l'automate.
+5. Tester le programme avec différents scénarios.
