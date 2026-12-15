@@ -1,0 +1,6 @@
+1. Qui était Turing ? Alan Turing était un mathématicien et cryptologue britannique, considéré comme l'un des pères de l'informatique.
+2. De quand date la machine de Turing ? Elle a été imaginée en 1936.
+3. Pourquoi Turing a-t-il créé une telle machine ? Pour étudier les limites du calcul et définir mathématiquement ce qu'est un algorithme.
+4. Y a-t-il une ou plusieurs machines de Turing ? Il existe une infinité de machines de Turing, chacune pouvant effectuer un calcul différent.
+5. Pourquoi les machines de Turing sont-elles importantes ? Elles sont à la base de l'informatique théorique et permettent de comprendre ce qu'un ordinateur peut ou ne peut pas calculer.
+6. Qu'est-ce qu'une machine de Turing universelle ? C'est une machine capable de simuler n'importe quelle autre machine de Turing à partir de sa description et de ses données.
